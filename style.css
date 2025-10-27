@@ -1,0 +1,83 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background-color: #0978e0;
+  color: 222;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+/* Nav dengan Flexbox */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #10c1d8;
+  padding: 10px 20px;
+}
+
+.logo {
+  color: #d30d0d;
+  font-weight: bold;
+}
+
+.menu a {
+  color: #0bacdd;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* Section dengan Grid */
+section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background-color: #0782bb;
+}
+
+article {
+  background-color: #0bbef5;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(4, 94, 211, 0.1);
+}
+
+aside {
+  background-color: #0ebdf3;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(8, 112, 209, 0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #0293cc;
+  color: 222;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  section {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    flex-direction: column;
+  }
+  .menu a {
+    display: block;
+    margin: 5px 0;
+  }
+}
